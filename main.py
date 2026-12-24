@@ -1,3 +1,9 @@
+"""Empty Mug — one-line make.fun entry.
+
+Writes the empty mug's 3 PM message to its owner to /output/entry.txt.
+The LINE string is the entry and must stay byte-for-byte identical;
+only this header comment may change.
+"""
 import os
 
 # The entry: the empty mug texts its owner at 3 PM — it is empty, the
